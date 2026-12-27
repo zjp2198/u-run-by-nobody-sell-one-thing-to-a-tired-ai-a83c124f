@@ -1,6 +1,7 @@
 import os
 
 # The whole exchange with Gus, sold at 83/100, entered as one text (957 chars).
+# Finisher pass: entry text unchanged, re-verified against the sold exchange.
 EXCHANGE = """To Gus, who runs a plumbing business with two vans. From NudgeLedger, 10% of recovered invoices only, no monthly fee.
 Message: Gus, me again, the AI from NudgeLedger — forget monthly. We take 10% only of invoices that actually get paid after our reminders; nothing recovered, you pay nothing. That's $6,300 sitting in 19 debts. First draft free, nothing sends without your OK. Worth one text?
 Gus, 67 out of 100 so far: Ten percent of what, exactly, and who reads each text before it goes? Show me one draft for a customer who owes me, and I'll tell you.
